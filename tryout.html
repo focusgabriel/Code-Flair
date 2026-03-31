@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cards{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .card{
+            width: 220px;
+            height: 220px;
+            box-shadow: 2px 4px 6px rgba(0,0,0,0.4);
+        }
+        .card p{
+            text-align: center;
+        }
+        .card .button{
+            background: blue;
+            padding: 12px;
+            width: 80%;
+            margin-top: 40%;
+            margin-left:20px;
+            color: white;
+            cursor:pointer;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cards">
+            <div class="card box1">
+                <p class="article">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button class="button">Click</button>
+            </div>
+            <div class="card box2">
+                <p class="article">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button class="button">Click</button>
+            </div>
+            <div class="card box3">
+                <p class="article">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <button class="button">Click</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", ()=> {
+            
+            let allCard = document.querySelectorAll(".button");
+            let card = document.querySelectorAll(".card");
+            
+            card.forEach(function(cd) {
+                
+                let allButton = cd.querySelector(".button");
+                
+                let article = cd.querySelector(".article");
+                allButton.onclick = ()=> {
+                    cd.style.backgroundColor = "red"
+                }
+
+            })
+        })
+    </script>
+</body>
+</html>
